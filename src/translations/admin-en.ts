@@ -1,0 +1,18 @@
+export default {
+  'admin.login': 'Admin Login',
+  'admin.email': 'Email',
+  'admin.password': 'Password',
+  'admin.signin': 'Sign In',
+  'admin.signing': 'Signing in...',
+  'admin.dashboard': 'Dashboard',
+  'admin.appointments': 'Appointments',
+  'admin.calendar': 'Calendar',
+  'admin.contacts': 'Contacts',
+  'admin.files': 'Files',
+  'admin.treatments': 'Treatments',
+  'admin.settings': 'Calendar Settings',
+  'admin.quotes': 'Quotes',
+  'admin.invoices': 'Invoices',
+  'admin.logout': 'Logout',
+  'admin.welcome': 'Welcome to Admin Dashboard',
+};

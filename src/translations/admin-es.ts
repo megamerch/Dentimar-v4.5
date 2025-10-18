@@ -1,0 +1,18 @@
+export default {
+  'admin.login': 'Inicio de Sesión Admin',
+  'admin.email': 'Correo Electrónico',
+  'admin.password': 'Contraseña',
+  'admin.signin': 'Iniciar Sesión',
+  'admin.signing': 'Iniciando sesión...',
+  'admin.dashboard': 'Panel de Control',
+  'admin.appointments': 'Citas',
+  'admin.calendar': 'Calendario',
+  'admin.contacts': 'Contactos',
+  'admin.files': 'Archivos',
+  'admin.treatments': 'Tratamientos',
+  'admin.settings': 'Configuración del Calendario',
+  'admin.quotes': 'Presupuestos',
+  'admin.invoices': 'Facturas',
+  'admin.logout': 'Cerrar Sesión',
+  'admin.welcome': 'Bienvenido al Panel de Administración',
+};
